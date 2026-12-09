@@ -1,0 +1,9 @@
+import { Link, useNavigate, useParams } from "react-router-dom";
+function ProductDetails({ products, isAuthenticated, loading, onAddToCart, onBuyNow }) {
+ const {id}=useParams(); const navigate=useNavigate(); const product=products.find(item=>String(item.id)===id);
+ if(loading&&!product)return <section className="home"><p className="loading-message">Loading product...</p></section>;
+ if(!product)return <section className="home"><h2>Product not found</h2><button className="action-button" onClick={()=>navigate("/products")}>Back to products</button></section>;
+ const available=product.inStock!==false&&Number(product.quantity??1)>0;
+ return <section className="home"><button type="button" className="back-button" onClick={()=>navigate(-1)}>← Go back</button><div className="details-layout"><img className="details-image" src={product.image} alt={product.name}/><div className="details-content"><p className="eyebrow">PRODUCT DETAILS</p><p className="category">{product.category}</p><h2>{product.name}</h2><p className="details-price">₹{Number(product.price).toLocaleString("en-IN")}</p><p>{product.description||"No description has been added yet."}</p><p><strong>Status:</strong> {available?"Available":"Unavailable"}</p>{product.quantity!==undefined&&<p><strong>Quantity:</strong> {product.quantity}</p>}<div className="details-actions"><Link className="action-button secondary-action" to="/products">All products</Link>{available&&<><button className="action-button" onClick={()=>onAddToCart(product)}>Add to cart</button><button className="action-button buy-now-button" onClick={()=>onBuyNow(product)}>Buy now</button></>}{isAuthenticated&&<Link className="action-button secondary-action" to={`/admin/products/edit/${product.id}`}>Edit product</Link>}</div></div></div></section>;
+}
+export default ProductDetails;

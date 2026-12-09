@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+html { min-width: 320px; }
+body { margin: 0; font-family: "DM Sans", Arial, Helvetica, sans-serif; background: #f7f9f6; color: #14251f; -webkit-font-smoothing: antialiased; }
+button, input, select { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid #9acb79; outline-offset: 3px; }

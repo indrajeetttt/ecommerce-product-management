@@ -1,0 +1,184 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "Over-ear wireless headphones with immersive sound and a comfortable fit.",
+      "quantity": 20,
+      "inStock": true,
+      "price": 1999,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "description": "A sleek smartwatch for notifications, fitness tracking, and everyday convenience.",
+      "quantity": 15,
+      "inStock": true,
+      "price": 2999,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 3,
+      "name": "Running Shoes",
+      "description": "Lightweight running shoes for daily walks, workouts, and active lifestyles.",
+      "quantity": 12,
+      "inStock": true,
+      "price": 2499,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 4,
+      "name": "Everyday Backpack",
+      "description": "A versatile backpack with room for study materials and daily essentials.",
+      "quantity": 10,
+      "inStock": true,
+      "price": 1499,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 5,
+      "name": "Classic Cotton T-Shirt",
+      "description": "A soft, breathable cotton T-shirt with a comfortable everyday fit.",
+      "quantity": 25,
+      "inStock": true,
+      "price": 599,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 6,
+      "name": "Women's Casual Handbag",
+      "description": "A stylish everyday handbag with space for daily essentials.",
+      "quantity": 8,
+      "inStock": true,
+      "price": 1799,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 7,
+      "name": "Bluetooth Speaker",
+      "description": "A compact portable speaker for music at home or while travelling.",
+      "quantity": 14,
+      "inStock": true,
+      "price": 1299,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 8,
+      "name": "Sunglasses",
+      "description": "Classic sunglasses with a versatile design for sunny days.",
+      "quantity": 18,
+      "inStock": true,
+      "price": 899,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 9,
+      "name": "Ceramic Coffee Mug",
+      "description": "A minimalist ceramic mug for coffee, tea, and hot drinks.",
+      "quantity": 30,
+      "inStock": true,
+      "price": 349,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 10,
+      "name": "Desk Lamp",
+      "description": "A modern desk lamp for focused lighting in a workspace.",
+      "quantity": 9,
+      "inStock": true,
+      "price": 1099,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 11,
+      "name": "Mechanical Keyboard",
+      "description": "A comfortable keyboard for typing, study sessions, and productivity.",
+      "quantity": 7,
+      "inStock": true,
+      "price": 2399,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 12,
+      "name": "Travel Water Bottle",
+      "description": "A reusable bottle for work, classes, workouts, and travel.",
+      "quantity": 22,
+      "inStock": true,
+      "price": 499,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 13,
+      "name": "Denim Jacket",
+      "description": "A timeless denim jacket that layers easily over casual outfits.",
+      "quantity": 6,
+      "inStock": true,
+      "price": 2199,
+      "category": "Fashion",
+      "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 14,
+      "name": "Fitness Dumbbells",
+      "description": "Compact dumbbells for home workouts and strength training.",
+      "quantity": 11,
+      "inStock": true,
+      "price": 999,
+      "category": "Fitness",
+      "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 15,
+      "name": "Skincare Gift Set",
+      "description": "A gift-ready skincare set for a simple daily self-care routine.",
+      "quantity": 13,
+      "inStock": true,
+      "price": 1399,
+      "category": "Beauty",
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 16,
+      "name": "Classic Wrist Watch",
+      "description": "A classic wristwatch with a simple dial and versatile everyday style.",
+      "quantity": 5,
+      "inStock": true,
+      "price": 1899,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 17,
+      "name": "Wireless Mouse",
+      "description": "A compact wireless mouse for comfortable navigation.",
+      "quantity": 16,
+      "inStock": true,
+      "price": 699,
+      "category": "Electronics",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": 18,
+      "name": "Indoor Plant Pot",
+      "description": "A decorative indoor plant pot for a desk, shelf, or living space.",
+      "quantity": 4,
+      "inStock": true,
+      "price": 449,
+      "category": "Home",
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=85"
+    }
+  ]
+}
